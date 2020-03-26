@@ -1,5 +1,7 @@
-Pagina para documentar brazo robótico
+Pagina para documentar brazo robótico 
+
 ¿Qué es el brazo robótico?
+
 Para comenzar, tienes que saber qué es el brazo robótico y cuál es su origen. Se trata de un brazo mecánico que se puede programar y sus funciones principales son parecidas a las de un brazo humano. Este mecanismo puede ser parte de un robot más complejo o ser independiente.
 
 Sus diferentes partes se unen y conectan para hacer sus movimientos de rotación y traslación. Con estos movimientos, los usos de estos brazos se amplían ya que permiten mayor rapidez y desplazamiento de los objetos que transportan. Incluso se pueden realizar tareas más delicadas. Entre ellas, el ajuste de piezas o de tornillos en diferentes estructuras.
