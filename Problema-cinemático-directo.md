@@ -4,7 +4,7 @@ La resolución del problema cinemático directo consiste en encontrar las relaci
 
 Así, si se han escogido coordenadas cartesianas y ángulos de Euler para representar la posición y orientación del extremo de un robot de 5 grados de libertar, la solución al problema cinemático directo vendrá dada por las relaciones:
 
-
+![](https://github.com/mecaitsm/Brazo-robotico/blob/master/Imagenes/matrizxyz.JPG)
 
 Un robot de n grados de libertad está formado por n eslabones unidos por n articulaciones, de forma
 que cada par articulación-eslabón constituyen un grado de libertad. A cada eslabón se le puede asociar un
